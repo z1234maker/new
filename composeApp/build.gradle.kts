@@ -72,7 +72,6 @@ compose.desktop {
             packageVersion = "1.0.0"
             modules("jdk.unsupported")
             windows {
-                iconFile.set(project.file("icons/logo.ico"))
                 menu = true
                 upgradeUuid = "8d0b7b5e-3f0a-4d0a-9c3e-5a1f2b7c9e11"
             }
